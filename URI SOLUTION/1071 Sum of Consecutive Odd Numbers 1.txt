@@ -1,0 +1,44 @@
+
+
+
+
+X = int(input(""))
+Y = int(input(""))
+sum = 0
+
+if X < Y:
+    for i in range(X+1, Y):
+        if i % 2 != 0:
+
+            sum = sum + i
+    print(sum)
+
+elif X > Y:
+    for i in range(Y+1, X):
+        if i % 2 != 0:
+
+            sum = sum + i
+    print(sum)
+
+elif X == Y:
+    print("0")
+
+
+
+
+
+
+def main():
+    X = int(input())
+    Y = int(input())
+    start = min(X,Y)+1
+    end = max(X,Y)
+    if start % 2 == 0:
+        start += 1
+
+    sum = 0
+    for i in range(start, end, 2):
+        sum += i
+    print(sum)
+if __name__ == '__main__':
+    main()

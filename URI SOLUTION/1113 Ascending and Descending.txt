@@ -1,0 +1,26 @@
+while(True):
+    try:
+        a,b=list(map(int,input().split()))
+        if(a==b):
+            break
+        else:
+            if(a<b):
+                print("Crescente")
+            else:
+                print("Decrescente")
+    finally :
+        pass
+
+
+
+
+while True:
+
+    a, b = list(map(int,input().split()))
+    if a == b:
+        quit()
+    else:
+        if a < b:
+            print("Crescente")
+        else:
+            print("Decrescente")

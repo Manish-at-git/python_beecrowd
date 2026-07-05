@@ -1,0 +1,21 @@
+
+a = float(input())
+
+if a <= 2000:
+    print("Isento")
+
+elif a > 2000 and a <= 3000:
+    a = a - 2000
+    b = a*0.08
+    print("R$ %0.2f" %b)
+
+elif a > 3000 and a <= 4500:
+    a = a - 3000
+    b = (a*0.18) + 80
+    print("R$ %0.2f" %b)
+
+elif a > 4500:
+    a = a - 4500
+    b = (a*0.28) + 350
+    print("R$ %0.2f" %b)
+

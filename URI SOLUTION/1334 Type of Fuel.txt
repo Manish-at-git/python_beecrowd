@@ -1,0 +1,23 @@
+print("MUITO OBRIGADO")
+
+alcohol = 0
+gasoline = 0
+diesel = 0
+
+while True:
+    inp = int(input())
+
+    if inp == 1:
+        alcohol += 1
+
+    elif inp == 2:
+        gasoline += 1
+
+    elif inp == 3:
+        diesel += 1
+
+    if inp == 4:
+        print("Alcool: %d" % alcohol)
+        print("Gasolina: %d" % gasoline)
+        print("Diesel: %d" % diesel)
+        break

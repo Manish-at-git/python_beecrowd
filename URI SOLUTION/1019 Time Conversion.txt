@@ -1,0 +1,19 @@
+
+N = int(input(""))
+hour = int(N/3600)
+minn = int(N%3600)
+min = int(minn/60)
+sec = int(minn%60)
+print("{}:{}:{}".format(hour,min,sec))
+
+
+
+
+
+
+
+
+
+  
+n = int(input())
+print("{}:{}:{}".format(int(n/3600),int(n%3600/60),int(n%60)))

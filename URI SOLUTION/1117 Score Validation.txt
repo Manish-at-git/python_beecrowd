@@ -1,0 +1,17 @@
+count = 0
+sum = 0
+avg = 0
+
+while True:
+    a = float(input())
+
+    if 0 <= a <= 10:
+        count = count + 1
+        sum = sum + a
+
+    else:
+        print("nota invalida")
+    if count == 2:
+        avg = sum/2
+        print("media = %.2f" % avg)
+        break

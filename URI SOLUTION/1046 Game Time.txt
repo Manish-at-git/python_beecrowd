@@ -1,0 +1,25 @@
+
+
+strtTm, endTm = map(int,input().split())
+
+durationTm = endTm - strtTm
+
+if durationTm < 0:
+    durationTm = 24 + (endTm - strtTm)
+
+if strtTm == endTm:
+    print("O JOGO DUROU 24 HORA(S)")
+
+else:
+    print("O JOGO DUROU %d HORA(S)"%durationTm)
+
+
+
+
+
+a,b=list(map(int,input().split()))
+if(a<b):
+    time=b-a
+else:
+    time=b+24-a
+print("O JOGO DUROU {} HORA(S)".format(time))
